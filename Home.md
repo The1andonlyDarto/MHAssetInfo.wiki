@@ -7,8 +7,13 @@ Current goal is to have asset documentation about all mh games with tools availa
 Wiki Credits:
 
 Darto
+
 Siroos
+
 PittRBM
+
 Arturony
+
 YuzucchiNyan
+
 2Tie
