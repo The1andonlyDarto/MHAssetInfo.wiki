@@ -6,7 +6,7 @@
 * [Free HyperKinetics](https://drive.google.com/file/d/16Go20MkupqZBgr91v7I1PHBZsyxulhPx/view?usp=share_link) - [[Github](https://github.com/AsteriskAmpersand/MHW-Free-HyperKinetics)] - [[Documentation](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Free-Hyperkinetics-and-Independent-TIML-Works-Overview)] - Has a MHFU animation importing function that must be selected in the plugin installation window in blender.
  > This option is only compatible with 2.79c, and will not appear using 2.79. Needs a client restart after selecting to take effect, make sure to save your user settings beforehand.
 
-![](Images/MHFZ Guide/01_HyperKineticsMHFUAnimActivation.png)
+![](https://github.com/The1andonlyDarto/MHAssetInfo/Images/MHFZ_Guide/01_HyperKineticsMHFUAnimActivation.png)
 
 ***
 
