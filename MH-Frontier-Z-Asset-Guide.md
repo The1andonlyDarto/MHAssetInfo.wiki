@@ -1,3 +1,10 @@
+# Guide Credits
+ - [Soos](https://github.com/S1roos) - Animation Knowledge, Issue Diagnosis
+ - [The1andonlyDarto](https://github.com/The1andonlyDarto) - Model and texture editing, Guide page formatting
+ - [Block137](https://github.com/Block137) - UV texture Insight
+ - [Arturony](https://github.com/Arturony) - ReFrontier Usage, Python Script Editing
+
+
 # Required Files
 * [ReFrontier](https://drive.google.com/file/d/1i-myskLFhboXhTLqILVDznNFPaOaJT2S/view?usp=share_link) - [[Github](https://github.com/mhvuze/ReFrontier)] - Expected to compile on your own, so the download link I've included has a pre-compiled version that you can use immediately. File directory is `ReFrontier\ReFrontier\bin\Debug\ReFrontier.exe`
 * [Blender 2.79c](https://drive.google.com/file/d/1kL66seIIO7Gxw5wX-3vI_EduxTdUBUWI/view?usp=share_link) - 2.79c specifically due to the plugins used for importing the animations. 
