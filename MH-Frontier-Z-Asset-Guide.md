@@ -56,6 +56,10 @@ Just keep in mind that some models/textures the plugin struggles with properly r
 
 ![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHFZ_Guide/33_NoesisPluginUse3_TextureIssues.png)
 
+ In this case, the rendering issue can be circumvented by pressing F5 or clicking the golden orb icon with your mouse. 
+
+![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHFZ_Guide/34_NoesisPluginUse3_TextureIssues.png)
+
 ## Model Importing - Blender
 
 First, drag and drop the .pac file of your choice onto the ReFrontier.exe, it will spit out a decompressed folder with subfolders and .bin files inside. The first folder at the top when alphabetically sorted will contain a .fmod and .fskl file. When importing models into blender, The .fmod file comes first, and the .fskl file comes second. Once both are imported, run the command in the section below to create an armature from the empty bones the .fskl imported. Once that is done, feel free to delete the empties. Additionally you should parent the meshes under the armature. Just drag and drop the mesh onto the armature, and select the “With Empty Groups” option. 
