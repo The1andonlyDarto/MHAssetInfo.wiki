@@ -7,10 +7,12 @@
 
 # Required Files
 * [ReFrontier](https://drive.google.com/file/d/1i-myskLFhboXhTLqILVDznNFPaOaJT2S/view?usp=share_link) - [[Github](https://github.com/mhvuze/ReFrontier)] - Expected to compile on your own, so the download link I've included has a pre-compiled version that you can use immediately. File directory is `ReFrontier\ReFrontier\bin\Debug\ReFrontier.exe`
-* [Blender 2.79c](https://drive.google.com/file/d/1kL66seIIO7Gxw5wX-3vI_EduxTdUBUWI/view?usp=share_link) - 2.79c specifically due to the plugins used for importing the animations. 
-> **OUTDATED** _Hyperkinetics works for MHFU animations, MHFZ anims are usable but not supported due to .fmod and .fskl importers messing them up on import._
+* [Blender 2.79c](https://drive.google.com/file/d/1kL66seIIO7Gxw5wX-3vI_EduxTdUBUWI/view?usp=share_link) - [[Official Download Page](https://download.blender.org/release/Blender2.79/latest/)] 2.79c specifically due to the plugins used for importing the animations. On the official blender download page 2.79c is referred to as "blender-2.79-e045fe53f1b0".
 * [Monster Hunter Frontier Importer](https://drive.google.com/file/d/1Hou-y6jR_Y1ylv7WKOxMLEqd6cY-wuCn/view?usp=share_link) - [[Github](https://github.com/AsteriskAmpersand/Monster-Hunter-Frontier-Importer)] - Used for importing the .fmod and .fskl files that ReFrontier extracts.
 * [Free HyperKinetics](https://drive.google.com/file/d/16Go20MkupqZBgr91v7I1PHBZsyxulhPx/view?usp=share_link) - [[Github](https://github.com/AsteriskAmpersand/MHW-Free-HyperKinetics)] - [[Documentation](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Free-Hyperkinetics-and-Independent-TIML-Works-Overview)] - Has a MHFU animation importing function that must be selected in the plugin installation window in blender.
+> **EDITORS NOTE** _Hyperkinetics works for MHFU animations, MHFZ anims are usable but not supported due to .fmod and .fskl importers messing them up on import._
+* [Noesis](https://richwhitehouse.com/index.php?content=inc_projects.php&showproject=91) - This is the download link for Noesis, a very useful program for loading models and texture files, as well as exporting them into usable formats.
+* [Noesis FMOD plugin](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Tools/Noesis%20Plugins/tex_MH1_apx.py) As far as I'm aware, this comes with noesis naturally, but the plugin has been hosted just in case it isn't something that natively comes with Noesis.
 
 ![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHFZ_Guide/01_HyperKineticsMHFUAnimActivation.png)
 
@@ -34,7 +36,12 @@ You can type Refrontier.exe <name of a folder> and it will unpack every single f
  The first method is to use some of the commands stated above. The command we are interested in here is `-autoStage`. When unpacking some of the stage files, a message on the console would appear saying that the unpacked file might be stage-specific. If left alone, the data unpacked would be incomplete or be irrelevant in terms of usage. That’s why you can use that command to try and force the extraction of the additional files only if the program sees so. Don’t try to use -stageContainer on non stage-specific files because it would lead to an infinite loop of extraction between sub-folders. 
 The other commands are useful when trying to modify the game, such as changing textures or adding models. 
 
-## Model Importing
+## Model Importing - Noesis
+
+Noesis as it turns out, comes with a plugin for reading .fmod files frontier has. While it can't be used to load armatures, it is wonderful as a way to quickly preview models.
+
+
+## Model Importing - Blender
 
 First, drag and drop the .pac file of your choice onto the ReFrontier.exe, it will spit out a decompressed folder with subfolders and .bin files inside. The first folder at the top when alphabetically sorted will contain a .fmod and .fskl file. When importing models into blender, The .fmod file comes first, and the .fskl file comes second. Once both are imported, run the command in the section below to create an armature from the empty bones the .fskl imported. Once that is done, feel free to delete the empties. Additionally you should parent the meshes under the armature. Just drag and drop the mesh onto the armature, and select the “With Empty Groups” option. 
 
