@@ -9,6 +9,8 @@ Making a suggestion list here for things people have asked to see guides written
 
 [ ] - mh riders file extraction/decryption using quickbms plugin. Using asset studio to read and export files.
 
+[ ] - MHW and MHRise material file reading, for tracking down textures to a given model that aren't in the same folder. Displays the file directory of a given texture file as well as its name.
+
 
 
 
