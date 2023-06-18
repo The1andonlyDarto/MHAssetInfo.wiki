@@ -2,6 +2,7 @@ Making a suggestion list here for things people have asked to see guides written
 
 
 Games:
+
 [ ] - 2Tie's tools for 1st-2nd gen games
 
 [ ] - MT Framework 3dsmax tool usage (used to import/export .mod and .lmt files for 3u, 4u, xx/gu, stories 1)
@@ -14,6 +15,7 @@ Games:
 
 
 Blender:
+
 [ ] - General Lighting Notes (lighting use in blender, techniques, ect)
 
 [ ] - Emission texture baking (baking old style decal emissions onto a base model texture sheet, troubleshooting tips, ect)
