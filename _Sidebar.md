@@ -1,6 +1,6 @@
 ## [Home](https://github.com/The1andonlyDarto/MHAssetInfo/wiki)
 
-### [Article WIP Checklist](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Article-Suggestions)
+### [Article WIP Checklist](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Article-WIP-Checklist)
 
 ## Game Asset Guides
 
