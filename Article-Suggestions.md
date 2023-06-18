@@ -18,6 +18,6 @@ Blender:
 
 [ ] - General Lighting Notes (lighting use in blender, techniques, ect)
 
-[ ] - Emission texture baking (baking old style decal emissions onto a base model texture sheet, troubleshooting tips, ect)
+[ ] - Texture baking custom materials, emission texture baking (baking old style decal emissions onto a base model texture sheet, troubleshooting tips, ect)
 
 [ ] - Material node setups, texture separation (separating the alpha channel from images so it doesn't mess with the shader in Cycles)
