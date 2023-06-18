@@ -17,7 +17,9 @@
 game files lol - Siroos your shit goes here
 
 
+# Noesis Asset Processing
 
+There is a nice little guide written up for how to use Noesis [right here](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Using-Noesis-(Rise-Sunbreak)) in the context of handling Rise/Sunbreak assets. 
 
 
 
