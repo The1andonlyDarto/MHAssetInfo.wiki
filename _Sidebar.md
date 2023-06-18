@@ -2,7 +2,7 @@
 
 ## Game Asset Guides
 
-<details open>
+<details>
 <summary>MHFZ</summary>
 <br>
 
@@ -10,7 +10,7 @@
 
 </details>
 
-<details open>
+<details>
 <summary>MHRise:Sunbreak</summary>
 <br>
 
