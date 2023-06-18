@@ -10,6 +10,7 @@
 
 </details>
 
+<details open>
 <summary>MHRise:Sunbreak</summary>
 <br>
 
