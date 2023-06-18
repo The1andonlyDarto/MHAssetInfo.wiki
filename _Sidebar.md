@@ -15,7 +15,7 @@
 <br>
 
 * [MHRise:Sunbreak Asset Processing Guide](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MH-Rise-Sunbreak-Asset-Guide)
-* [Using Noesis (Rise/Sunbreak)](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Using-Noesis-(Rise-Sunbreak)))
+* [Using Noesis (Rise/Sunbreak)](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Using-Noesis-(Rise-Sunbreak))
 
 </details>
 
