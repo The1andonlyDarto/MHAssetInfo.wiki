@@ -14,8 +14,13 @@
 
 
 # Getting Started - File Extraction
-game files lol - Siroos your shit goes here
+First thing you need is your pak files. To find these, you can go on Steam, right click Rise, and browse local files. 
 
+Re_chunk_000.pak is a majority of the game, and re_chunk_000.pak.patch is TU5. 
+
+Next, you need to get these into the same folder as extract-rise-pak.bat. Either by copying the bat into the game files, or copying the pak into a folder with the bat. I prefer the latter, but either works.
+
+Then, drag the desired pak onto the bat. If not already installed, it will grab RETool.exe and the fileList and after a short wait, begin to extract files in the command window. This can take upwards of an hour or more, and there will be a message detailing how many files were extracted when it is done.
 
 # Noesis Asset Processing
 
