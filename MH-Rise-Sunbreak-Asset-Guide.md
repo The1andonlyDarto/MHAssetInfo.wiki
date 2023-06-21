@@ -15,16 +15,22 @@
 
 # Getting Started - File Extraction
 First thing you need is your pak files. To find these, you can go on Steam, right click Rise, and browse local files. 
+
 ![](https://raw.githubusercontent.com/The1andonlyDarto/MHAssetInfo/main/Images/MHSB_Guide/extractFiles1.png)
 
 Re_chunk_000.pak is a majority of the game, and re_chunk_000.pak.patch is TU5. 
+
 ![](https://raw.githubusercontent.com/The1andonlyDarto/MHAssetInfo/main/Images/MHSB_Guide/extractFiles2.png)
 
 Next, you need to get these into the same folder as extract-rise-pak.bat. Either by copying the bat into the game files, or copying the pak into a folder with the bat. I prefer the latter, but either works.
+
 ![](https://raw.githubusercontent.com/The1andonlyDarto/MHAssetInfo/main/Images/MHSB_Guide/extractFiles3.png)
 
 Then, drag the desired pak onto the bat. If not already installed, it will grab RETool.exe and the fileList and after a short wait, begin to extract files in the command window. This can take upwards of an hour or more, and there will be a message detailing how many files were extracted when it is done.
+
 ![](https://raw.githubusercontent.com/The1andonlyDarto/MHAssetInfo/main/Images/MHSB_Guide/extractFiles4.png)
+
+Once everything is over, you should have a folder with a bunch of subdirectories. The important folders will be in re_chunk_000\natives\STM\.
 
 # Noesis Asset Processing
 
