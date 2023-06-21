@@ -30,7 +30,7 @@ Then, drag the desired pak onto the bat. If not already installed, it will grab 
 
 ![](https://raw.githubusercontent.com/The1andonlyDarto/MHAssetInfo/main/Images/MHSB_Guide/extractFiles4.png)
 
-Once everything is over, you should have a folder with a bunch of subdirectories. The important folders will be in re_chunk_000\natives\STM\.
+Once everything is over, you should have a folder with a bunch of subdirectories. The important folders will be in [chunk name]\natives\STM\.
 
 # Noesis Asset Processing
 
