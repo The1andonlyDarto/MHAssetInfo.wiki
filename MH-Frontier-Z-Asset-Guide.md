@@ -33,8 +33,11 @@
 
 You can type Refrontier.exe <name of a folder> and it will unpack every single file that it finds within that directory. [Showed in this video](https://drive.google.com/file/d/1mauj2tPxtF5Moh9OVteFuV4LHxkgtHIL/view?usp=share_link), the usage of Refrontier with a folder and additional options. Alternatively, you can drag and drop the folder and it will unpack without any option.
 
- The first method is to use some of the commands stated above. The command we are interested in here is `-autoStage`. When unpacking some of the stage files, a message on the console would appear saying that the unpacked file might be stage-specific. If left alone, the data unpacked would be incomplete or be irrelevant in terms of usage. That’s why you can use that command to try and force the extraction of the additional files only if the program sees so. Don’t try to use -stageContainer on non stage-specific files because it would lead to an infinite loop of extraction between sub-folders. 
+The first method is to use some of the commands stated above. The command we are interested in here is `-autoStage` which is to be used for maps such as the various hubs and hunting locales. When unpacking some of the stage files, a message on the console would appear saying that the unpacked file might be stage-specific. If left alone, the data unpacked would be incomplete or be irrelevant in terms of usage. That’s why you can use that command to try and force the extraction of the additional files only if the program sees so. Don’t try to use -stageContainer on non stage-specific files because it would lead to an infinite loop of extraction between sub-folders. 
 The other commands are useful when trying to modify the game, such as changing textures or adding models. 
+
+You can also drag and drop individual .pac files onto the ReFrontier.exe and it will extract only that pak into the directory where it is located.
+
 
 ## Model Previewing - Noesis
 
