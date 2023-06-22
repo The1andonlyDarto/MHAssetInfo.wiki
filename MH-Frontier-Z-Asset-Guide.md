@@ -38,6 +38,7 @@ The other commands are useful when trying to modify the game, such as changing t
 
 You can also drag and drop individual .pac files onto the ReFrontier.exe in the file explorer and it will extract only that pak into the directory where it is located. This is particularly relevant if you're trying to extract a single, specific file.
 
+![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHFZ_Guide/New_video_AdobeExpress.gif)
 
 ## Model Previewing - Noesis
 
