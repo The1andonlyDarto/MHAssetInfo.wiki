@@ -37,6 +37,8 @@ Player Armor (i.e. m00_arm or f01_leg) and Weapons (anything starting with 'w' i
 
 Monsters are contained in `MHF-ZZ-Root-Folder\dat\emmodel` and `MHF-ZZ-Root-Folder\dat\emmodel-hd`, hd containing the higher resolution textures.
 
+Stages, which include Hunting Locals, Villages, Pubs and Hubs are contained in `MHF-ZZ-Root-Folder\dat\stage` and `MHF-ZZ-Root-Folder\dat\stage-hd`.
+
  Refrontier has a wide variety of options that can be helpful when working with Frontier files. When typing Refrontier.exe on the console without any parameter it will return a list of all of the options and a short description of them. Here is a screenshot of that.
 
 ![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHFZ_Guide/02_ReFrontierUsage.png)
