@@ -10,7 +10,7 @@
 * [Noesis - Official Download Page](https://richwhitehouse.com/index.php?content=inc_projects.php&showproject=91) - This is the download link for Noesis, a very useful program for loading models and texture files, as well as exporting them into usable formats.
 * [Noesis FMOD plugin](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Tools/Noesis%20Plugins/tex_MH1_apx.py) - As far as I'm aware, this comes with noesis naturally, but the plugin has been hosted just in case it isn't something that natively comes with Noesis.
 * [Blender 2.79c](https://drive.google.com/file/d/1kL66seIIO7Gxw5wX-3vI_EduxTdUBUWI/view?usp=share_link) - [[Official Download Page](https://download.blender.org/release/Blender2.79/latest/)] 2.79c specifically due to the plugins used for importing the animations. On the official blender download page 2.79c is referred to as "blender-2.79-e045fe53f1b0".
-* [Monster Hunter Frontier Importer](https://drive.google.com/file/d/1Hou-y6jR_Y1ylv7WKOxMLEqd6cY-wuCn/view?usp=share_link) - [[Github](https://github.com/AsteriskAmpersand/Monster-Hunter-Frontier-Importer)] - Used for importing the .fmod and .fskl files that ReFrontier extracts.
+* Blender Plugin: [Monster Hunter Frontier Importer](https://drive.google.com/file/d/1Hou-y6jR_Y1ylv7WKOxMLEqd6cY-wuCn/view?usp=share_link) - [[Github](https://github.com/AsteriskAmpersand/Monster-Hunter-Frontier-Importer)] - Used for importing the .fmod and .fskl files that ReFrontier extracts.
 * [Free HyperKinetics](https://drive.google.com/file/d/16Go20MkupqZBgr91v7I1PHBZsyxulhPx/view?usp=share_link) - [[Github](https://github.com/AsteriskAmpersand/MHW-Free-HyperKinetics)] - [[Documentation](https://github.com/Ezekial711/MonsterHunterWorldModding/wiki/Free-Hyperkinetics-and-Independent-TIML-Works-Overview)] - Has a MHFU animation importing function that must be selected in the plugin installation window in blender.
 > **EDITORS NOTE** _Hyperkinetics works for MHFU animations, MHFZ anims are usable but not supported due to .fmod and .fskl importers messing them up on import._
 
@@ -27,6 +27,13 @@
 
 ## ReFrontier
 
+Once you've downloaded the [ReFrontier](https://drive.google.com/file/d/1i-myskLFhboXhTLqILVDznNFPaOaJT2S/view?usp=share_link) executable, your first step would be locating the files you wish to extract the contents of. Dragging and dropping like so is usually enough for most files.
+
+![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHFZ_Guide/New_video_AdobeExpress.gif)
+
+Here are some File directories for finding commonly sought after asset types;
+Player Armor (i.e. m00_arm or f01_leg) and Weapons are contained in: `MHF-ZZ-Root-Folder\dat\extend\`
+
  Refrontier has a wide variety of options that can be helpful when working with Frontier files. When typing Refrontier.exe on the console without any parameter it will return a list of all of the options and a short description of them. Here is a screenshot of that.
 
 ![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHFZ_Guide/02_ReFrontierUsage.png)
@@ -38,7 +45,7 @@ The other commands are useful when trying to modify the game, such as changing t
 
 You can also drag and drop individual .pac files onto the ReFrontier.exe in the file explorer and it will extract only that pak into the directory where it is located. This is particularly relevant if you're trying to extract a single, specific file.
 
-![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHFZ_Guide/New_video_AdobeExpress.gif)
+
 
 ## Model Previewing - Noesis
 
