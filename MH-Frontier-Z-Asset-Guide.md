@@ -32,7 +32,10 @@ Once you've downloaded the [ReFrontier](https://drive.google.com/file/d/1i-myskL
 ![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHFZ_Guide/New_video_AdobeExpress.gif)
 
 Here are some File directories for finding commonly sought after asset types;
-Player Armor (i.e. m00_arm or f01_leg) and Weapons are contained in: `MHF-ZZ-Root-Folder\dat\extend\`
+
+Player Armor (i.e. m00_arm or f01_leg) and Weapons (anything starting with 'w' i.e. we000) are contained in: `MHF-ZZ-Root-Folder\dat\extend\`
+
+Monsters are contained in `MHF-ZZ-Root-Folder\dat\emmodel` and `MHF-ZZ-Root-Folder\dat\emmodel-hd`, hd containing the higher resolution textures.
 
  Refrontier has a wide variety of options that can be helpful when working with Frontier files. When typing Refrontier.exe on the console without any parameter it will return a list of all of the options and a short description of them. Here is a screenshot of that.
 
