@@ -8,7 +8,12 @@
 <summary>MHFZ</summary>
 <br>
 
-* [MHFZ Asset Processing Guide](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MH-Frontier-Z-Asset-Guide)
+* [Guide Credits](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MH-Frontier-Z-Asset-Guide)
+* [Required Files](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Getting-Started-(Frontier-Z)#guide-credits)
+* [Getting Started](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Getting-Started-(Frontier-Z)#getting-started)
+* [Using Noesis](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Using-Noesis-(Frontier-Z))
+* [Blender Importing](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Blender-Importing-(Frontier-Z))
+
 
 </details>
 
