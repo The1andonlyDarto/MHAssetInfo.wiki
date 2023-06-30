@@ -28,8 +28,10 @@
 ## ReFrontier
 
 ### File Extraction
+To begin, you're going to need the [ReFrontier](https://drive.google.com/file/d/1i-myskLFhboXhTLqILVDznNFPaOaJT2S/view?usp=share_link) executable file. 
+Its normally expected for you to compile it on your own from their [Github files](https://github.com/mhvuze/ReFrontier), so the download link I've included has a pre-compiled version that you can use immediately. File directory is `ReFrontier\ReFrontier\bin\Debug\ReFrontier.exe`
 
-Once you've downloaded the [ReFrontier](https://drive.google.com/file/d/1i-myskLFhboXhTLqILVDznNFPaOaJT2S/view?usp=share_link) executable, your first step would be locating the files you wish to extract the contents of. Dragging and dropping like so is usually enough for most files.
+Once you've downloaded  executable, your first step would be locating the files you wish to extract the contents of. Dragging and dropping like so is usually enough for most files.
 
 ![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHFZ_Guide/New_video_AdobeExpress.gif)
 
