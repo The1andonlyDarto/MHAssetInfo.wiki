@@ -60,3 +60,8 @@ The first method is to use some of the commands stated above. The command we are
 The other commands are useful when trying to modify the game, such as changing textures or adding models. 
 
 You can also drag and drop individual .pac files onto the ReFrontier.exe in the file explorer and it will extract only that pak into the directory where it is located. This is particularly relevant if you're trying to extract a single, specific file.
+
+# Model Importing
+To continue this guide, there are 2 different programs you can use to process models. Both of which have guides written for how to use them;
+ * [Noesis](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Using-Noesis-(Frontier-Z)) excells for quick model previews, but can support exporting as well.
+ * [Blender](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Blender-Importing-(Frontier-Z)) is your best tool for this, but takes a little longer to get set up. Supports model editing, posing, and animations.
