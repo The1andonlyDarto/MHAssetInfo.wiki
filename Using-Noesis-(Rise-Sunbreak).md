@@ -45,6 +45,7 @@ From here, you can see the "mod" and "mot" folders. The animation files for mons
 From here, select a .motlist.528 file and it will show you all the selectable animations in that given file, as well as their length and if it is a looping animation or not.
 
 Here's some handy tables that _attempt_ to document the different motlists and what they typically contain.
+
 **RISE**
 | Motlist Label | Animation Contents |
 | ------------- | ------------- |
