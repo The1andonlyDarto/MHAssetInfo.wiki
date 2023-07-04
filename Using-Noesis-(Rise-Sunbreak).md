@@ -60,7 +60,7 @@ Here's some handy tables that _attempt_ to document the different motlists and w
 | Motlist Label | Animation Contents |
 | ------------- | ------------- |
 | emXX_XX_23.motlist | new MR attacks for basegame monsters |
-| emXX_XX_02.motlist | title update turf wars |
+| emXX_XX_35.motlist | title update turf wars |
 
 Sunbreak monsters seem to have a random assortment of motlists 06 through 25, with various animations spread throughout. No clue if there's a pattern; if the animation is not in 00 through 05, it's likely in one of these.
 
