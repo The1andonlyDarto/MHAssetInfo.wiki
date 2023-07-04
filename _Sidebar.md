@@ -5,7 +5,15 @@
 ## Game Asset Guides
 
 <details>
-<summary>MHFZ</summary>
+<summary>Explore</summary>
+<br>
+
+* [Model ID [Weapons]](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Model-IDs-%5BWeapons%5D-(Explore))
+
+</details>
+
+<details>
+<summary>Frontier Z</summary>
 <br>
 
 * [Guide Credits](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Getting-Started-(Frontier-Z)#guide-credits)
@@ -18,7 +26,7 @@
 </details>
 
 <details>
-<summary>MHRise:Sunbreak</summary>
+<summary>Rise:Sunbreak</summary>
 <br>
 
 * [MHRise:Sunbreak Asset Processing Guide](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MH-Rise-Sunbreak-Asset-Guide)
