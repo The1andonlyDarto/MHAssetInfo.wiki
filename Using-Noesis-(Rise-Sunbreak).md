@@ -44,6 +44,24 @@ From here, you can see the "mod" and "mot" folders. The animation files for mons
 
 From here, select a .motlist.528 file and it will show you all the selectable animations in that given file, as well as their length and if it is a looping animation or not.
 
+Here's some handy tables that _attempt_ to document the different motlists and what they typically contain.
+**RISE**
+| Motlist Label | Animation Contents |
+| ------------- | ------------- |
+| emXX_XX_00.motlist | grounded combat idles, walking, running, turning |
+| emXX_XX_01.motlist | flying, flying transitions  |
+| emXX_XX_02.motlist | attacks |
+| emXX_XX_03.motlist | flinching, tripping, status, dying |
+| emXX_XX_04.motlist | roar, environmental interactions |
+| emXX_XX_05.motlist | turf wars, wyvern riding |
+
+**SUNBREAK**
+| Motlist Label | Animation Contents |
+| ------------- | ------------- |
+| emXX_XX_23.motlist | new MR attacks for basegame monsters |
+| emXX_XX_02.motlist | title update turf wars |
+monsters seem to have a random assortment of motlists 06 through 25, with various animations spread throughout. No clue if there's a pattern; if the animation is not in 00 through 05, it's likely in one of these.
+
 ![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHSB_Guide/10_Noesis_AnimLoading03_DirectoryNav.png)
 
 Once you've selected the animations you want to load, select "OK".
