@@ -30,8 +30,11 @@
 <summary>Rise:Sunbreak</summary>
 <br>
 
-* [MHRise:Sunbreak Asset Processing Guide](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MH-Rise-Sunbreak-Asset-Guide)
+* [Guide Credits](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MH-Rise-Sunbreak-Asset-Guide#guide-credits)
+* [Required Files](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MH-Rise-Sunbreak-Asset-Guide#required-files)
+* [Getting Started](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MH-Rise-Sunbreak-Asset-Guide#getting-started---file-extraction)
 * [Using Noesis](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Using-Noesis-(Rise-Sunbreak))
+* [Noesis Exporting](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Using-Noesis-(Rise-Sunbreak)#exporting-models-animations-and-textures-from-noesis)
 
 </details>
 
