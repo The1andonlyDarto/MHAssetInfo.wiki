@@ -14,4 +14,4 @@ wg000 (Contains files wg000 through wg499) - [Imgur](https://imgur.com/a/SH0ChYq
 
 wg500 (Contains files wg500 through wg928) - [Imgur](https://imgur.com/a/5IYXPFY)
 
-wh000 (Contains files wh000 through mh499) - [Imgur](https://imgur.com/a/cEfKeQI) (Work in Progress)
+wh000 (Contains files wh000 through mh499) - [Imgur](https://imgur.com/a/cEfKeQI)
