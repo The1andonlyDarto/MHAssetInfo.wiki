@@ -21,6 +21,7 @@
 * [Getting Started](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Getting-Started-(Frontier-Z)#getting-started)
 * [Using Noesis](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Using-Noesis-(Frontier-Z))
 * [Blender Importing](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Blender-Importing-(Frontier-Z))
+* [Blender Editing](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Blender-Editing-(Frontier-Z))
 * [Animations (Hyperkinetics)](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Animation-Files-(Hyperkinetics))
 * [Model IDs [Weapons]](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Model-IDs-%5BWeapons%5D-(Frontier-Z))
 
