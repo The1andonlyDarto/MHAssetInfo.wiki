@@ -1,3 +1,5 @@
+Previous Article: [Getting Started](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Getting-Started-(Frontier-Z)#getting-started)
+
 # Importing into Blender
 
 ## Blender Plugin Installation
