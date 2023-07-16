@@ -25,9 +25,19 @@ Here's what the act of separation looks like in the Outliner window. Note how th
 ![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHFZ_Guide/60_Blender_Editing_MeshSeperation_05.png)
 ![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHFZ_Guide/61_Blender_Editing_MeshSeperation_06.png)
 
-There is also a script, just in case you don't want to do it manually.
+***
 
-[insert script here]
+Just in case you don't want to do it manually, here are 2 scripts Pitt worked on that automatically separate these meshes, and the the latter will merge similar materials together that use the same textures.
+
+In order to use them, load the script into the Text Editor window in blender and select "Run Script".
+
+![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHFZ_Guide/95_Blender_MeshSeperation_Script.png)
+
+No Merge Script: [Download](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Tools/MHFZ%20Tools/Frontier_MatNoMerge.txt)
+
+Merge Script: [Download](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Tools/MHFZ%20Tools/Frontier_MatMerge.txt)
+
+***
 
 ## Tail Reattachment Surgery
 
