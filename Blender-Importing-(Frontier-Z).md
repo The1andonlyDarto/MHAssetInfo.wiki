@@ -69,3 +69,5 @@ Step 6: Pose your model, have fun!
 ![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHFZ_Guide/51_Blender_PluginUsage_11_FCONVERT_Armature_Posed.png)
 
 ![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHFZ_Guide/52_Blender_PluginUsage_12_FCONVERT_Armature_PosedRendered.png)
+
+Next Article: [Blender Editing](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Blender-Editing-(Frontier-Z))
