@@ -33,3 +33,5 @@ When exporting a model from Noesis, navigate to the "file" tab, and select the "
 From there, you can select various options which will carry over on export. By default `.fbx` is the file type used, but selecting that will reveal a drop down which has other file formats such as `.gltf` and `.dae`.
 
 ![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHFZ_Guide/36_NoesisPluginUse3_Exporting02.png)
+
+Next Article: [Blender Importing](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Blender-Importing-(Frontier-Z))
