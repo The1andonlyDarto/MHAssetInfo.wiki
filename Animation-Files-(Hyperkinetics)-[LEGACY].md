@@ -103,17 +103,6 @@ Note that some bones DO use scaling, the neck, and the chest here for example. T
 
  Yay, no more chicken neck and snail eyes!
 
-### Model Processing
-
- Ok, so, you might have noticed at this point that there’s only a handful of meshes, but a lot of materials, right? Well, in short, these materials separate out different parts of a given mesh within 1 mesh type. If you’re wanting to condense the materials down from 60+ to less than ten, here’s a short guide on separating out the different meshes.
-First, while in edit mode, use Ctrl+A, then P and select “By Material”.
-
-![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHFZ_Guide/15_ModelProcessing01ByMaterial.png)
-
- Now you should have all your meshes separated by material! Don’t forget to unlink the extra materials in case there’s any stragglers. Keeping 1 material per mesh is good practice as it is. You can use Node groups to create synced materials across different texture sheets.
-
-![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHFZ_Guide/16_ModelProcessing02ByMaterial.png)
-
 ### Textures
 
  When the textures are first extracted from the .pac file, they’re encoded using the “Indexed color 8-bit gamma integer” format, which applications like gimp hate. This leads to nasty artifacting in Alpha channels and the inability to decompose the image into RGB/A channels. 
