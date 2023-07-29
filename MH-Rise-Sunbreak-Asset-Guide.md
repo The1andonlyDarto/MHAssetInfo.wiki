@@ -1,5 +1,8 @@
 # Guide Credits
 
+* [The1andonlyDarto](https://github.com/The1andonlyDarto) - Guide Writer
+* [Soos](https://github.com/S1roos) - Feedback, Editor
+
 # Required Files
 * extract-rise-pak.bat - [[Source Download](https://github.com/mhvuze/MonsterHunterRiseModding/raw/main/files/extract-rise-pak.zip)] - Batch file for unpacking pak files. Place anywhere, then drag a .pak file onto the .bat file. The latest version of RETool and the list file will be downloaded automatically. [Use this for the Game Pass PC version.](https://github.com/mhvuze/MonsterHunterRiseModding/raw/main/files/extract-rise-pak-gamepass.zip)
 * RE Tool - [[Source Download](https://github.com/mhvuze/MonsterHunterRiseModding/raw/main/files/REtool.exe)] - Tool for unpacking .pak containers. Requires [mhrisePC.list](https://github.com/mhvuze/MonsterHunterRiseModding/blob/main/files/mhrisePC.list) file. This link is a custom version of RE Tool with pak and quest file decryption support by dtlnor.
