@@ -24,4 +24,4 @@ wi500 (Contains files wi500 through wi999) - [Imgur](https://imgur.com/a/m1QU3HY
 
 wk000 (Contains files wk000 through wk499) - [Imgur](https://imgur.com/a/tWYMBio)
 
-wk500 (Contains files wk500 through wk602) - [Imgur](https://imgur.com/a/yqrONj8) - WORK IN PROGRESS
+wk500 (Contains files wk500 through wk602) - [Imgur](https://imgur.com/a/yqrONj8)
