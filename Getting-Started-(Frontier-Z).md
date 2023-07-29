@@ -1,6 +1,6 @@
 # Guide Credits
  - [Soos](https://github.com/S1roos) - Animation Knowledge, Issue Diagnosis
- - [The1andonlyDarto](https://github.com/The1andonlyDarto) - Model and texture editing, Guide page formatting
+ - [The1andonlyDarto](https://github.com/The1andonlyDarto) - Model and Texture editing, Guide page formatting
  - [Block137](https://github.com/Block137) - UV texture Insight
  - [Arturony](https://github.com/Arturony) - ReFrontier Usage, Python Script Editing
 
