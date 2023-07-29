@@ -1,5 +1,8 @@
 Below are some imgur albums containing screenshots of the weapons from Monster Hunter Frontier. I am in need of people who can identify the ways these weapons were obtained, such as monsters, events, festivals, paid downloadable content, promo codes, ect...
 
+Here is the link to the data dump I used for identifying these models - [Google Sheets](https://docs.google.com/spreadsheets/d/17MDQ21T6ysP8rlFvs8ti6vxKaR2YIwctlgWg0810tyg/edit?usp=sharing)
+
+
 These albums are organized by folder name, these weapon folders are located in `MHF-ZZ-Root-Folder\dat\extend\`.
 
 we000 (Contains files we000 through we499) - [Imgur](https://imgur.com/a/MtMyc7t)
