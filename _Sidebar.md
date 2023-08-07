@@ -31,6 +31,8 @@
 <summary>World:Iceborne</summary>
 <br>
 
+* [Edited Mod3 Importer](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Edited-MHW-Mod3-Importer)
+
 </details>
 
 
