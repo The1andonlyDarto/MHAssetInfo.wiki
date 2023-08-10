@@ -15,7 +15,7 @@ These albums are organized by folder name, these weapon folders are located in `
 
 
 
-we000 - [Imgur](https://imgur.com/a/MtMyc7t) *note, missing pictures for weapons from Dos and some frontier weapons. Will update eventually
+we000 - [Imgur](https://imgur.com/a/fPAcjEI) *note, missing pictures for weapons from Dos and some frontier weapons. Will update eventually [Has been updated]
 > Contains files we000 through we499
 
 we500 - [Imgur](https://imgur.com/a/kROqqe5)
