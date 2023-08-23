@@ -42,6 +42,7 @@
 <summary>Rise:Sunbreak</summary>
 <br>
 
+* [MHRise:SB Video Tutorial](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MHRise:SB-Video-Tutorial)
 * [Guide Credits](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MH-Rise-Sunbreak-Asset-Guide#guide-credits)
 * [Required Files](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MH-Rise-Sunbreak-Asset-Guide#required-files)
 * [Getting Started](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MH-Rise-Sunbreak-Asset-Guide#getting-started---file-extraction)
