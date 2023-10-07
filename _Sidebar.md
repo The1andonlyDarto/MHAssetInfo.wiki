@@ -9,6 +9,7 @@
 <br>
 
 * [Model IDs [Weapons]](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Model-IDs-%5BWeapons%5D-(Explore))
+* [Armor + Weapon Fan Translations](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MH-Explore-Equipment-Fan-Translations)
 
 </details>
 
