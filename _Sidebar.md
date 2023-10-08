@@ -52,6 +52,15 @@
 
 </details>
 
+
+<details>
+<summary>Dragelia Lost</summary>
+<br>
+
+*[Dragelia Lost X MH Assets](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Dragelia-Lost-MH-Themed-Equipment)
+ 
+</details>
+
 ## Blender Guides
 
 
