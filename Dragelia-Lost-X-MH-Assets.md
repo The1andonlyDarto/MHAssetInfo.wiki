@@ -10,4 +10,4 @@ Present are weapons for Rathalos, Fatalis, and some character unique weapons for
 
 Unique Animations for the Hunter skins for Berserker, Sarisse and Vanessa
 
-[https://imgur.com/a/Mlq0ypd](Imgur)
+[Imgur](https://imgur.com/a/Mlq0ypd)
