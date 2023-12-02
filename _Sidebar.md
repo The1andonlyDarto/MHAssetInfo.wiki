@@ -5,8 +5,14 @@
 ## Game Asset Guides
 
 <details>
+<summary>3ds Asset Processing</summary>
+
+* [Extracting 3ds game Assets using Godmode9](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/3DS-Game-Dumping-using-Godmode9)
+
+</details>
+
+<details>
 <summary>Explore</summary>
-<br>
 
 * [Model IDs [Weapons]](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Model-IDs-%5BWeapons%5D-(Explore))
 *  [Armor + Weapon Fan Translations](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MH-Explore-Equipment-Fan-Translations)
@@ -15,7 +21,6 @@
 
 <details>
 <summary>Frontier Z</summary>
-<br>
 
 * [Guide Credits](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Getting-Started-(Frontier-Z)#guide-credits)
 * [Required Files](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Getting-Started-(Frontier-Z)#required-files)
@@ -31,7 +36,6 @@
 
 <details>
 <summary>World:Iceborne</summary>
-<br>
 
 * [MHW:IB Video Tutorial](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MHW:IB-Video-Tutorial)
 * [Edited Mod3 Importer](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Edited-MHW-Mod3-Importer)
@@ -41,7 +45,6 @@
 
 <details>
 <summary>Rise:Sunbreak</summary>
-<br>
 
 * [MHRise:SB Video Tutorial](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MHRise:SB-Video-Tutorial)
 * [Guide Credits](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MH-Rise-Sunbreak-Asset-Guide#guide-credits)
@@ -55,7 +58,6 @@
 
 <details>
 <summary>Dragelia Lost</summary>
-<br>
 
 * [Dragelia Lost X MH Assets](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Dragelia-Lost-X-MH-Assets)
  
