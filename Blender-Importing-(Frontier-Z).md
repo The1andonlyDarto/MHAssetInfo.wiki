@@ -28,7 +28,7 @@ Step 4: Click on the checkbox next to your plugin that you just installed in ord
 
 Alright. Once you have the plugin installed you should be able to see 3 new options in your "Import" selection. We're going to go over those new options in the order they're used during the model importing process.
 
-Step 1: Select "MHF FMOD (.fmod)" from the Import tab, and import an `.fmod` file of your choice. For the sake of this guide I am using em080 (espinas) as an example.
+Step 1: Select "MHF FMOD (.fmod)" from the Import tab, and import an `.fmod` file of your choice. For the sake of this guide I am using em080 (Espinas) as an example.
 
 ![](https://github.com/The1andonlyDarto/MHAssetInfo/blob/main/Images/MHFZ_Guide/41_Blender_PluginUsage_01_FMOD.png)
 
