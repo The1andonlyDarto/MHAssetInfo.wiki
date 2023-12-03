@@ -4,12 +4,9 @@
 
 ## Game Asset Guides
 
-<details>
-<summary>3ds Asset Processing</summary>
-
 * [Extracting 3ds game Assets using Godmode9](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/3DS-Game-Dumping-using-Godmode9)
+* [2Tie's OldGen MH Importing Guide](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/2Tie's-Old-Gen-MH-Model-Importing)
 
-</details>
 
 <details>
 <summary>Explore</summary>
