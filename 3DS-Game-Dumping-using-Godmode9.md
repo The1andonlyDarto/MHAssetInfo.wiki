@@ -1,3 +1,5 @@
+Link to how to hack your 3ds so you can dump game files [here](https://3ds.hacks.guide/).
+
 Note: This article's contents are taken from an old reddit post word for word. I'd give credit if I knew who wrote the article, but the user has long since been deleted.
 
 Url to the original article [here](https://www.reddit.com/r/3dshacks/comments/98wumx/how_to_extract_romfs_of_a_game_for_mods/).
