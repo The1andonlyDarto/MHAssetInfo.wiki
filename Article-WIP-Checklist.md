@@ -3,7 +3,7 @@ Making a suggestion list here for things people have asked to see guides written
 
 ## Games:
 
-[ ] - 2Tie's tools for 1st-2nd gen games
+[X] - 2Tie's tools for 1st-2nd gen games
 
 [ ] - stories 2 file extraction -> blender importing via the stories 2 plugin. texture conversion and .dds reading. (can noesis read stories 2 textures yet?)
 
