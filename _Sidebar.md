@@ -6,7 +6,7 @@
 
 * [Extracting 3ds game Assets using Godmode9](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/3DS-Game-Dumping-using-Godmode9)
 * [2Tie's OldGen MH Importing Guide](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/2Tie's-Old-Gen-MH-Model-Importing)
-
+* [Texture Conversion - RawTex Usage Guide](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/RawTex-Usage-%E2%80%90-Deswizzling-Textures)
 
 <details>
 <summary>Explore</summary>
