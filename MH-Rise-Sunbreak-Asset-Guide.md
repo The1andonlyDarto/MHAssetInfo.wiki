@@ -21,7 +21,7 @@ First thing you need is your pak files. To find these, you can go on Steam, righ
 
 ![](https://raw.githubusercontent.com/The1andonlyDarto/MHAssetInfo/main/Images/MHSB_Guide/extractFiles1.png)
 
-Re_chunk_000.pak is a majority of the game, and re_chunk_000.pak.patch is TU5. 
+Re_chunk_000.pak is a majority of the game, and re_chunk_000.pak.patch contains the Title Updates. 
 
 ![](https://raw.githubusercontent.com/The1andonlyDarto/MHAssetInfo/main/Images/MHSB_Guide/extractFiles2.png)
 
