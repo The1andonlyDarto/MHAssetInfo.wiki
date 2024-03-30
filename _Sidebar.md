@@ -35,7 +35,7 @@
 <summary>World:Iceborne</summary>
 
 * [MHW:IB Video Tutorial](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MHW:IB-Video-Tutorial)
-* [Edited Mod3 Importer](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MHW-Mod3-Importers)
+* [MHW:IB Model file Mod3 Importers](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/MHW-Mod3-Importers)
 
 </details>
 
