@@ -25,6 +25,7 @@
 * [Using Noesis](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Using-Noesis-(Frontier-Z))
 * [Blender Importing](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Blender-Importing-(Frontier-Z))
 * [Blender Editing](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Blender-Editing-(Frontier-Z))
+* [Tail Reattachment Surgery](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Blender-Editing-(Frontier-Z)#tail-reattachment-surgery)
 * [> Emission Materials](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Blender-Editing-(Frontier-Z)#emission-materials)
 * [Animations (Hyperkinetics) - LEGACY](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Animation-Files-(Hyperkinetics)-%5BLEGACY%5D)
 * [Model IDs [Weapons]](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/Model-IDs-%5BWeapons%5D-(Frontier-Z))
