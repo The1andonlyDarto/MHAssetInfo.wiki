@@ -5,7 +5,7 @@
 ## Game Asset Guides
 
 
-* [Model ID Master Datasheet (Google Sheets - WIP)](https://docs.google.com/spreadsheets/d/1dLvVquwX2pwz5AaTFIM0kZ-2CQzSP7jLT89Ub4T-it4/edit?usp=sharing)
+* [Model ID Master Datasheet (Google Sheets)](https://docs.google.com/spreadsheets/d/1dLvVquwX2pwz5AaTFIM0kZ-2CQzSP7jLT89Ub4T-it4/edit?usp=sharing)
 * [Extracting 3ds game Assets using Godmode9](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/3DS-Game-Dumping-using-Godmode9)
 * [2Tie's OldGen MH Importing Guide](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/2Tie's-Old-Gen-MH-Model-Importing)
 * [Texture Conversion - RawTex Usage Guide](https://github.com/The1andonlyDarto/MHAssetInfo/wiki/RawTex-Usage-%E2%80%90-Deswizzling-Textures)
