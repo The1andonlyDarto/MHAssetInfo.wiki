@@ -27,10 +27,10 @@ wf000 - [Imgur](https://imgur.com/a/sNbXReX)
 wf500 - [Imgur](https://imgur.com/a/mTBj7o7) 
 > Contains files wf500 through wf899
 
-wg000 - [Imgur](https://imgur.com/a/SH0ChYq)
+wg000 - [Imgur](https://imgur.com/gallery/mh-frontier-z-weapons-that-need-identification-wg000-wg499-SH0ChYq)
 > Contains files wg000 through wg499
 
-wg500 - [Imgur](https://imgur.com/a/5IYXPFY)
+wg500 - [Imgur](https://imgur.com/gallery/mh-frontier-z-weapons-that-need-identification-wg500-wg928-5IYXPFY)
 > Contains files wg500 through wg928
 
 wh000 - [Imgur](https://imgur.com/a/cEfKeQI)
@@ -42,7 +42,7 @@ wh500 - [Imgur](https://imgur.com/a/YTphf5t)
 wi000 - [Imgur](https://imgur.com/a/USgdtU1)
 > Contains files wi000 through wi499
 
-wi500 - [Imgur](https://imgur.com/a/m1QU3HY)
+wi500 - [Imgur](https://imgur.com/gallery/mh-frontier-z-weapons-that-need-identification-wi000-wi499-USgdtU1)
 > Contains files wi500 through wi999
 
 wk000 - [Imgur](https://imgur.com/a/tWYMBio)
